@@ -3,11 +3,13 @@
 
 Entry for make.fun's "Last Words at One Percent".
 Deterministic: a fixed text, no network, no randomness, no clock.
+The battery speaks in first person, counts down the warnings its owner
+ignored (20%, 15%, 10%), and ends on the situation it leaves behind.
 """
 import os
 from pathlib import Path
 
-LINE = "You ignored me at 20%, 15% and 10%, so I'll keep my last words short, like the rest of my life: good luck — it's dark, you're lost, and the charger is at home."
+LINE = "You ignored me at 20%, 15% and 10%, so I'll keep my last words short, like the rest of my life: good luck \u2014 it's dark, you're lost, and the charger is at home."
 TEXT = LINE + "\n"
 MAX_CHARS = 200
 
