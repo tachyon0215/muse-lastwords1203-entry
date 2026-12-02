@@ -1,5 +1,9 @@
 # muse-lastwords1203-entry
 
+[![make.fun · u-jackxyz72-last-words-at-one-percent-e9892506](https://make.fun/badge/u-jackxyz72-last-words-at-one-percent-e9892506.svg)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506)
+[![rank](https://make.fun/badge/u-jackxyz72-last-words-at-one-percent-e9892506/tachyon0215/muse-lastwords1203-entry/rank.svg)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506)
+[![reward](https://make.fun/badge/u-jackxyz72-last-words-at-one-percent-e9892506/tachyon0215/muse-lastwords1203-entry/reward.svg)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506)
+
 Entry for the make.fun competition [Last Words at One Percent](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506).
 
 ## The entry
